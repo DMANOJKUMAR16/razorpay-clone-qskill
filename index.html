@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Razorpay — Payment Gateway, Payment Links & Payment Pages</title>
+  <meta name="description" content="Accept payments, do payouts and manage your business finances with Razorpay. India's best payment gateway with seamless integration." />
+  <link rel="icon" href="assets/images/razorpay-favicon.png" type="image/png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="/" class="nav-logo">
+        <img src="assets/images/razorpay-logo.svg" alt="Razorpay" class="logo-img" />
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <ul class="nav-menu">
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link">Products <span class="chevron">&#8964;</span></a>
+            <div class="mega-dropdown">
+              <div class="dropdown-grid">
+                <div class="dropdown-col">
+                  <h4 class="dropdown-title">Accept Payments</h4>
+                  <a href="#" class="dropdown-item"><span class="ddi-icon">💳</span><span><strong>Payment Gateway</strong><br><small>Integrate UPI, Cards, NetBanking & more</small></span></a>
+                  <a href="#" class="dropdown-item"><span class="ddi-icon">🔗</span><span><strong>Payment Links</strong><br><small>Share a link, collect payments instantly</small></span></a>
+                  <a href="#" class="dropdown-item"><span class="ddi-icon">📄</span><span><strong>Payment Pages</strong><br><small>Build a payment page without code</small></span></a>
+                  <a href="#" class="dropdown-item"><span class="ddi-icon">🔁</span><span><strong>Subscriptions</strong><br><small>Automate recurring payments</small></span></a>
+                </div>
+                <div class="dropdown-col">
+                  <h4 class="dropdown-title">Business Banking</h4>
+                  <a href="#" class="dropdown-item"><span class="ddi-icon">🏦</span><span><strong>RazorpayX</strong><br><small>Current account + smart banking</small></span></a>
+                  <a href="#" class="dropdown-item"><span class="ddi-icon">💸</span><span><strong>Payouts</strong><br><small>Automate vendor & employee payments</small></span></a>
+                  <a href="#" class="dropdown-item"><span class="ddi-icon">💰</span><span><strong>Corporate Cards</strong><br><small>Expense management made easy</small></span></a>
+                </div>
+                <div class="dropdown-col">
+                  <h4 class="dropdown-title">Lending</h4>
+                  <a href="#" class="dropdown-item"><span class="ddi-icon">📈</span><span><strong>Line of Credit</strong><br><small>Instant credit for your business</small></span></a>
+                  <a href="#" class="dropdown-item"><span class="ddi-icon">🛡️</span><span><strong>Capital</strong><br><small>Working capital loans</small></span></a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link">Solutions <span class="chevron">&#8964;</span></a>
+            <div class="dropdown-simple">
+              <a href="#">Startups</a>
+              <a href="#">Enterprise</a>
+              <a href="#">E-Commerce</a>
+              <a href="#">SaaS</a>
+              <a href="#">EdTech</a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">Pricing</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link">Resources <span class="chevron">&#8964;</span></a>
+            <div class="dropdown-simple">
+              <a href="#">Documentation</a>
+              <a href="#">Developer API</a>
+              <a href="#">Blog</a>
+              <a href="#">Community</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="btn-login">Login</a>
+        <a href="#" class="btn-signup">Sign Up</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <div class="hero-bg-gradient"></div>
+    <div class="hero-grid-pattern"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Trusted by 5 Million+ Businesses
+        </div>
+        <h1 class="hero-title">
+          Power Your <span class="gradient-text">Finance</span>,<br />
+          Fuel Your <span class="gradient-text">Growth</span>
+        </h1>
+        <p class="hero-desc">
+          Accept payments. Automate payouts. Manage business finances.<br />
+          All in one place with India's most powerful payments platform.
+        </p>
+        <div class="hero-cta">
+          <a href="#" class="btn-primary">Create Account <span class="btn-arrow">→</span></a>
+          <a href="#" class="btn-outline">Explore Products</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value">5M+</span>
+            <span class="stat-label">Businesses</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-value">₹10L Cr+</span>
+            <span class="stat-label">Payments Processed</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-value">100+</span>
+            <span class="stat-label">Payment Modes</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card hero-card-main">
+          <div class="card-header">
+            <div class="card-logo">R</div>
+            <div class="card-title">
+              <strong>Payment Dashboard</strong>
+              <span>Live Overview</span>
+            </div>
+            <div class="card-status"><span class="pulse"></span> Live</div>
+          </div>
+          <div class="card-chart">
+            <div class="chart-bars">
+              <div class="bar" style="height:40%"><span>Mon</span></div>
+              <div class="bar" style="height:65%"><span>Tue</span></div>
+              <div class="bar" style="height:55%"><span>Wed</span></div>
+              <div class="bar" style="height:80%"><span>Thu</span></div>
+              <div class="bar" style="height:60%"><span>Fri</span></div>
+              <div class="bar active" style="height:90%"><span>Sat</span></div>
+              <div class="bar" style="height:70%"><span>Sun</span></div>
+            </div>
+          </div>
+          <div class="card-metrics">
+            <div class="metric">
+              <span class="metric-value">₹4,82,350</span>
+              <span class="metric-label">Today's Revenue</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">+24.6%</span>
+              <span class="metric-label growth">vs yesterday</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card hero-card-sm card-left">
+          <div class="mini-card-icon">✅</div>
+          <div>
+            <strong>Payment Successful</strong>
+            <p>₹12,000 from Razorpay</p>
+          </div>
+        </div>
+
+        <div class="hero-card hero-card-sm card-right">
+          <div class="mini-card-icon">🚀</div>
+          <div>
+            <strong>Payout Initiated</strong>
+            <p>₹50,000 to vendor</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#f7f8fa"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ========== TRUSTED BY ========== -->
+  <section class="trusted">
+    <div class="container">
+      <p class="trusted-label">Trusted by India's leading brands</p>
+      <div class="trusted-logos">
+        <div class="logo-track">
+          <div class="brand-logo">Airtel</div>
+          <div class="brand-logo">BookMyShow</div>
+          <div class="brand-logo">Byju's</div>
+          <div class="brand-logo">Cred</div>
+          <div class="brand-logo">Dream11</div>
+          <div class="brand-logo">Flipkart</div>
+          <div class="brand-logo">Meesho</div>
+          <div class="brand-logo">OYO</div>
+          <div class="brand-logo">PharmEasy</div>
+          <div class="brand-logo">Swiggy</div>
+          <div class="brand-logo">Zepto</div>
+          <div class="brand-logo">Zomato</div>
+          <!-- duplicate for seamless scroll -->
+          <div class="brand-logo">Airtel</div>
+          <div class="brand-logo">BookMyShow</div>
+          <div class="brand-logo">Byju's</div>
+          <div class="brand-logo">Cred</div>
+          <div class="brand-logo">Dream11</div>
+          <div class="brand-logo">Flipkart</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRODUCTS ========== -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Our Products</span>
+        <h2 class="section-title">Everything you need to<br /><span class="gradient-text">run your business</span></h2>
+        <p class="section-desc">From accepting first payment to managing payroll — we have a full suite of products for your business needs.</p>
+      </div>
+
+      <div class="products-grid">
+        <div class="product-card featured">
+          <div class="product-icon gateway-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="8" fill="#2d63f0" opacity="0.15"/>
+              <path d="M8 10h16v2H8v-2zm0 5h16v2H8v-2zm0 5h10v2H8v-2z" fill="#2d63f0"/>
+            </svg>
+          </div>
+          <h3>Payment Gateway</h3>
+          <p>Accept payments from customers across all channels—website, app, and more. Support for 100+ payment modes.</p>
+          <ul class="product-features">
+            <li>UPI, Cards, NetBanking, Wallets</li>
+            <li>International Payments</li>
+            <li>EMI & Pay Later</li>
+            <li>Smart Payment Routing</li>
+          </ul>
+          <a href="#" class="product-link">Learn more →</a>
+        </div>
+
+        <div class="product-card">
+          <div class="product-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="8" fill="#0ea67f" opacity="0.15"/>
+              <circle cx="16" cy="16" r="6" stroke="#0ea67f" stroke-width="2" fill="none"/>
+              <path d="M16 10v6l3 3" stroke="#0ea67f" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Payment Links</h3>
+          <p>Create and share payment links via SMS, email, or WhatsApp. Collect payments without a website.</p>
+          <a href="#" class="product-link">Learn more →</a>
+        </div>
+
+        <div class="product-card">
+          <div class="product-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="8" fill="#f05a2d" opacity="0.15"/>
+              <rect x="8" y="6" width="16" height="20" rx="2" stroke="#f05a2d" stroke-width="2" fill="none"/>
+              <path d="M11 12h10M11 16h7" stroke="#f05a2d" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Payment Pages</h3>
+          <p>Build branded payment pages for your business without writing a single line of code.</p>
+          <a href="#" class="product-link">Learn more →</a>
+        </div>
+
+        <div class="product-card">
+          <div class="product-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="8" fill="#8a2be2" opacity="0.15"/>
+              <path d="M6 16 C6 10 26 10 26 16 C26 22 6 22 6 16Z" stroke="#8a2be2" stroke-width="2" fill="none"/>
+              <circle cx="16" cy="16" r="3" fill="#8a2be2"/>
+            </svg>
+          </div>
+          <h3>Subscriptions</h3>
+          <p>Automate recurring billing with flexible subscription plans. Works with all major payment methods.</p>
+          <a href="#" class="product-link">Learn more →</a>
+        </div>
+
+        <div class="product-card">
+          <div class="product-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="8" fill="#1a73e8" opacity="0.15"/>
+              <path d="M8 22 L8 14 L14 10 L20 14 L24 12 L24 22 Z" stroke="#1a73e8" stroke-width="2" fill="none" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>RazorpayX</h3>
+          <p>A powerful business banking platform with current accounts, payouts, and expense management built-in.</p>
+          <a href="#" class="product-link">Learn more →</a>
+        </div>
+
+        <div class="product-card">
+          <div class="product-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="8" fill="#e8b800" opacity="0.15"/>
+              <path d="M10 22 L16 10 L22 22" stroke="#e8b800" stroke-width="2" stroke-linejoin="round" fill="none"/>
+              <path d="M12 18h8" stroke="#e8b800" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Capital</h3>
+          <p>Get instant access to working capital loans and credit lines tailored for your business needs.</p>
+          <a href="#" class="product-link">Learn more →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PAYMENT GATEWAY HIGHLIGHT ========== -->
+  <section class="gateway-highlight">
+    <div class="container">
+      <div class="highlight-grid">
+        <div class="highlight-content">
+          <span class="section-badge">Payment Gateway</span>
+          <h2 class="section-title">India's Most <span class="gradient-text">Powerful</span> Payment Gateway</h2>
+          <p class="section-desc">Seamless checkout experience. Highest success rates. 100+ payment modes. Plug-and-play integration with your website, app, or platform.</p>
+          <div class="highlight-features">
+            <div class="hf-item">
+              <span class="hf-icon">⚡</span>
+              <div>
+                <strong>Lightning Fast Checkout</strong>
+                <p>Pre-filled forms with saved cards. Complete in just one click.</p>
+              </div>
+            </div>
+            <div class="hf-item">
+              <span class="hf-icon">🛡️</span>
+              <div>
+                <strong>Bank-Grade Security</strong>
+                <p>PCI DSS Level 1 compliant. End-to-end encryption on all transactions.</p>
+              </div>
+            </div>
+            <div class="hf-item">
+              <span class="hf-icon">📊</span>
+              <div>
+                <strong>Smart Analytics</strong>
+                <p>Real-time dashboard with detailed insights on every payment.</p>
+              </div>
+            </div>
+            <div class="hf-item">
+              <span class="hf-icon">🔌</span>
+              <div>
+                <strong>Easy Integration</strong>
+                <p>Go live in minutes with our SDKs for all major platforms.</p>
+              </div>
+            </div>
+          </div>
+          <a href="#" class="btn-primary">Start Accepting Payments →</a>
+        </div>
+        <div class="highlight-visual">
+          <div class="checkout-mockup">
+            <div class="checkout-header">
+              <div class="checkout-merchant">
+                <div class="merchant-avatar">S</div>
+                <div>
+                  <strong>Swiggy</strong>
+                  <small>Food Delivery</small>
+                </div>
+              </div>
+              <div class="checkout-amount">₹ 349.00</div>
+            </div>
+            <div class="checkout-tabs">
+              <button class="tab active">UPI</button>
+              <button class="tab">Cards</button>
+              <button class="tab">NetBanking</button>
+              <button class="tab">Wallets</button>
+            </div>
+            <div class="checkout-upi">
+              <div class="upi-qr">
+                <div class="qr-placeholder">
+                  <div class="qr-grid">
+                    <div class="qr-block"></div><div class="qr-block qr-white"></div><div class="qr-block"></div>
+                    <div class="qr-block qr-white"></div><div class="qr-block"></div><div class="qr-block qr-white"></div>
+                    <div class="qr-block"></div><div class="qr-block qr-white"></div><div class="qr-block"></div>
+                  </div>
+                  <span>Scan to Pay</span>
+                </div>
+              </div>
+              <div class="upi-divider"><span>or</span></div>
+              <div class="upi-input-group">
+                <input type="text" class="upi-input" placeholder="Enter UPI ID (e.g. 9876543210@upi)" readonly />
+                <button class="upi-verify">Verify</button>
+              </div>
+            </div>
+            <div class="checkout-apps">
+              <div class="upi-app">
+                <div class="app-icon gpay">G</div>
+                <span>GPay</span>
+              </div>
+              <div class="upi-app">
+                <div class="app-icon phonepe">P</div>
+                <span>PhonePe</span>
+              </div>
+              <div class="upi-app">
+                <div class="app-icon paytm">T</div>
+                <span>Paytm</span>
+              </div>
+            </div>
+            <button class="checkout-pay-btn">Pay ₹349.00 →</button>
+            <div class="checkout-footer">
+              <span>Secured by</span>
+              <strong>Razorpay</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RAZORPAYX ========== -->
+  <section class="razorpayx-section">
+    <div class="container">
+      <div class="highlight-grid reverse">
+        <div class="highlight-visual">
+          <div class="banking-mockup">
+            <div class="bank-header">
+              <span class="bank-badge">RazorpayX</span>
+              <strong>Business Account</strong>
+            </div>
+            <div class="bank-balance">
+              <span class="balance-label">Available Balance</span>
+              <span class="balance-amount">₹ 18,42,350.00</span>
+            </div>
+            <div class="bank-actions">
+              <button class="bank-action-btn">↑ Pay</button>
+              <button class="bank-action-btn">↓ Add Money</button>
+              <button class="bank-action-btn">⬌ Transfer</button>
+            </div>
+            <div class="bank-transactions">
+              <div class="txn">
+                <div class="txn-info"><strong>Vendor Payment - ABC Corp</strong><small>23 Apr 2025</small></div>
+                <span class="txn-amount debit">-₹25,000</span>
+              </div>
+              <div class="txn">
+                <div class="txn-info"><strong>Customer Refund</strong><small>22 Apr 2025</small></div>
+                <span class="txn-amount debit">-₹1,200</span>
+              </div>
+              <div class="txn">
+                <div class="txn-info"><strong>Settlement Received</strong><small>21 Apr 2025</small></div>
+                <span class="txn-amount credit">+₹1,82,000</span>
+              </div>
+              <div class="txn">
+                <div class="txn-info"><strong>Payroll — April</strong><small>20 Apr 2025</small></div>
+                <span class="txn-amount debit">-₹3,40,000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="highlight-content">
+          <span class="section-badge razorpayx-badge">RazorpayX</span>
+          <h2 class="section-title">Smart Business Banking <span class="gradient-text">Built for Scale</span></h2>
+          <p class="section-desc">A powerful current account with automated payouts, expense management, and real-time reconciliation. Say goodbye to manual banking forever.</p>
+          <div class="highlight-features">
+            <div class="hf-item">
+              <span class="hf-icon">🏦</span>
+              <div><strong>Current Account</strong><p>Open a feature-rich business account with zero balance requirement.</p></div>
+            </div>
+            <div class="hf-item">
+              <span class="hf-icon">🤖</span>
+              <div><strong>Automated Payouts</strong><p>Schedule vendor payments, salaries, and refunds on autopilot.</p></div>
+            </div>
+            <div class="hf-item">
+              <span class="hf-icon">💳</span>
+              <div><strong>Corporate Cards</strong><p>Issue virtual and physical cards with spend controls for your team.</p></div>
+            </div>
+          </div>
+          <a href="#" class="btn-primary razorpayx-btn">Explore RazorpayX →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PAYMENT MODES ========== -->
+  <section class="payment-modes">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">100+ Payment Modes</span>
+        <h2 class="section-title">Every way your customer<br /><span class="gradient-text">wants to pay</span></h2>
+      </div>
+      <div class="modes-grid">
+        <div class="mode-card">
+          <div class="mode-icon">📱</div>
+          <h4>UPI</h4>
+          <p>GPay, PhonePe, Paytm, BHIM & all UPI apps</p>
+        </div>
+        <div class="mode-card">
+          <div class="mode-icon">💳</div>
+          <h4>Cards</h4>
+          <p>Visa, Mastercard, RuPay, Amex & more</p>
+        </div>
+        <div class="mode-card">
+          <div class="mode-icon">🏦</div>
+          <h4>Net Banking</h4>
+          <p>All major banks supported</p>
+        </div>
+        <div class="mode-card">
+          <div class="mode-icon">👛</div>
+          <h4>Wallets</h4>
+          <p>Paytm, Amazon Pay, FreeCharge & more</p>
+        </div>
+        <div class="mode-card">
+          <div class="mode-icon">📅</div>
+          <h4>EMI</h4>
+          <p>No-cost EMI on cards & Cardless EMI</p>
+        </div>
+        <div class="mode-card">
+          <div class="mode-icon">🌍</div>
+          <h4>International</h4>
+          <p>100+ currencies across 100+ countries</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NUMBERS ========== -->
+  <section class="numbers-section">
+    <div class="container">
+      <div class="numbers-grid">
+        <div class="number-item">
+          <span class="number-value" data-target="5000000">5M+</span>
+          <span class="number-label">Businesses Trust Razorpay</span>
+        </div>
+        <div class="number-item">
+          <span class="number-value">₹10L Cr+</span>
+          <span class="number-label">Payments Processed Annually</span>
+        </div>
+        <div class="number-item">
+          <span class="number-value">100+</span>
+          <span class="number-label">Payment Methods Supported</span>
+        </div>
+        <div class="number-item">
+          <span class="number-value">99.99%</span>
+          <span class="number-label">Uptime Guaranteed</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== INTEGRATIONS ========== -->
+  <section class="integrations">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Integrations</span>
+        <h2 class="section-title">Works with your <span class="gradient-text">favorite tools</span></h2>
+        <p class="section-desc">Plug-and-play integrations with all major e-commerce, CRM, and business platforms.</p>
+      </div>
+      <div class="integrations-grid">
+        <div class="integration-badge">Shopify</div>
+        <div class="integration-badge">WooCommerce</div>
+        <div class="integration-badge">Magento</div>
+        <div class="integration-badge">WordPress</div>
+        <div class="integration-badge">Wix</div>
+        <div class="integration-badge">Squarespace</div>
+        <div class="integration-badge">Zoho</div>
+        <div class="integration-badge">Tally</div>
+        <div class="integration-badge">Salesforce</div>
+        <div class="integration-badge">HubSpot</div>
+        <div class="integration-badge">Stripe</div>
+        <div class="integration-badge">+ many more</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DEVELOPER SECTION ========== -->
+  <section class="developer-section">
+    <div class="container">
+      <div class="highlight-grid">
+        <div class="highlight-content">
+          <span class="section-badge dev-badge">For Developers</span>
+          <h2 class="section-title">Built by Devs,<br /><span class="gradient-text">Loved by Devs</span></h2>
+          <p class="section-desc">Clean APIs, detailed documentation, SDKs for all major languages, and a thriving developer community. Go live in under 30 minutes.</p>
+          <div class="dev-langs">
+            <span class="lang-badge">Node.js</span>
+            <span class="lang-badge">Python</span>
+            <span class="lang-badge">PHP</span>
+            <span class="lang-badge">Java</span>
+            <span class="lang-badge">Ruby</span>
+            <span class="lang-badge">.NET</span>
+            <span class="lang-badge">Go</span>
+          </div>
+          <div class="dev-ctas">
+            <a href="#" class="btn-primary">View Documentation →</a>
+            <a href="#" class="btn-ghost">API Reference</a>
+          </div>
+        </div>
+        <div class="highlight-visual">
+          <div class="code-mockup">
+            <div class="code-header">
+              <span class="code-dot red"></span>
+              <span class="code-dot yellow"></span>
+              <span class="code-dot green"></span>
+              <span class="code-filename">payment.js</span>
+            </div>
+            <pre class="code-block"><code><span class="code-keyword">const</span> <span class="code-var">Razorpay</span> = <span class="code-fn">require</span>(<span class="code-str">'razorpay'</span>);
+
+<span class="code-keyword">const</span> <span class="code-var">instance</span> = <span class="code-keyword">new</span> <span class="code-fn">Razorpay</span>({
+  key_id: <span class="code-str">'rzp_live_xxxxxxxxxxxx'</span>,
+  key_secret: <span class="code-str">'your_secret_key'</span>
+});
+
+<span class="code-keyword">const</span> <span class="code-var">order</span> = <span class="code-keyword">await</span> instance.orders.<span class="code-fn">create</span>({
+  amount: <span class="code-num">50000</span>, <span class="code-comment">// amount in paise</span>
+  currency: <span class="code-str">'INR'</span>,
+  receipt: <span class="code-str">'order_rcptid_11'</span>
+});
+
+console.<span class="code-fn">log</span>(<span class="code-str">'Order Created:'</span>, order.id);
+<span class="code-comment">// Proceed to capture payment on frontend</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Testimonials</span>
+        <h2 class="section-title">Loved by businesses <span class="gradient-text">across India</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Razorpay has completely transformed our payment experience. The integration was smooth, and success rates are the best we've seen."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">S</div>
+            <div>
+              <strong>Sriharsha Majety</strong>
+              <small>CEO, Swiggy</small>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"RazorpayX has automated our entire vendor payment cycle. What used to take 3 days now happens in seconds."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">K</div>
+            <div>
+              <strong>Kunal Shah</strong>
+              <small>Founder, CRED</small>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The Razorpay dashboard gives us real-time insights that help us make faster business decisions. Absolutely love it."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">R</div>
+            <div>
+              <strong>Ritesh Agarwal</strong>
+              <small>Founder & CEO, OYO</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRICING ========== -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Pricing</span>
+        <h2 class="section-title">Simple, transparent <span class="gradient-text">pricing</span></h2>
+        <p class="section-desc">No hidden fees. No setup costs. Pay only for successful transactions.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-tag">Standard</div>
+          <div class="pricing-rate">2%<span>/transaction</span></div>
+          <p>For businesses getting started with online payments.</p>
+          <ul class="pricing-features">
+            <li>✓ All payment modes</li>
+            <li>✓ Instant activation</li>
+            <li>✓ T+2 settlements</li>
+            <li>✓ Basic analytics</li>
+            <li>✓ Email & chat support</li>
+          </ul>
+          <a href="#" class="btn-outline">Get Started Free</a>
+        </div>
+        <div class="pricing-card featured-pricing">
+          <div class="pricing-tag">Business</div>
+          <div class="pricing-rate">Custom<span>/transaction</span></div>
+          <p>For growing businesses with high transaction volumes.</p>
+          <ul class="pricing-features">
+            <li>✓ Everything in Standard</li>
+            <li>✓ Lower transaction rates</li>
+            <li>✓ Same-day settlements</li>
+            <li>✓ Advanced analytics</li>
+            <li>✓ Priority support</li>
+            <li>✓ Dedicated account manager</li>
+          </ul>
+          <a href="#" class="btn-primary">Contact Sales</a>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-tag">Enterprise</div>
+          <div class="pricing-rate">Talk to us</div>
+          <p>For large-scale businesses with custom requirements.</p>
+          <ul class="pricing-features">
+            <li>✓ Everything in Business</li>
+            <li>✓ Custom integration</li>
+            <li>✓ Instant settlements</li>
+            <li>✓ 24/7 dedicated support</li>
+            <li>✓ SLA guarantees</li>
+            <li>✓ On-site onboarding</li>
+          </ul>
+          <a href="#" class="btn-outline">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA SECTION ========== -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-content">
+          <h2>Ready to accelerate your <span class="gradient-text">growth?</span></h2>
+          <p>Join 5 million+ businesses. Set up your account in minutes. No technical knowledge required.</p>
+          <div class="cta-actions">
+            <a href="#" class="btn-primary btn-large">Create Free Account →</a>
+            <a href="#" class="btn-ghost">Talk to Sales</a>
+          </div>
+        </div>
+        <div class="cta-visual">
+          <div class="cta-bg-blob"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="footer-logo-r">R</span>azorpay
+          </div>
+          <p>Making payments simple, smart, and secure for businesses of all sizes across India.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h5>Products</h5>
+            <a href="#">Payment Gateway</a>
+            <a href="#">Payment Links</a>
+            <a href="#">Payment Pages</a>
+            <a href="#">Subscriptions</a>
+            <a href="#">Smart Collect</a>
+            <a href="#">Route</a>
+          </div>
+          <div class="footer-col">
+            <h5>Business Banking</h5>
+            <a href="#">RazorpayX</a>
+            <a href="#">Payouts</a>
+            <a href="#">Payroll</a>
+            <a href="#">Corporate Cards</a>
+            <a href="#">Capital</a>
+            <a href="#">Line of Credit</a>
+          </div>
+          <div class="footer-col">
+            <h5>Company</h5>
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Press</a>
+            <a href="#">Blog</a>
+            <a href="#">Partners</a>
+          </div>
+          <div class="footer-col">
+            <h5>Support</h5>
+            <a href="#">Documentation</a>
+            <a href="#">API Reference</a>
+            <a href="#">Status Page</a>
+            <a href="#">Community</a>
+            <a href="#">Contact Us</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Razorpay Software Private Limited. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Security</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
